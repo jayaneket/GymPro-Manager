@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GymPro Manager 2.2</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+	<header>
+		<h1>🏋️ GymPro Manager 2.2</h1>
+		<p>Acompanhe sua evolução física</p>
+	</header>
+
+	<section class="card">
+
+		<h2>📊 Perfil</h2>
+
+		<input type="text" id="nome" placeholder="Nome">
+
+		<input type="number" id="idade" placeholder="Idade">
+
+		<input type="number" id="altura" placeholder="Altura (cm)">
+
+		<input type="number" id="peso" placeholder="Peso atual (kg)">
+
+		<input type="number" id="gordura" placeholder="% Gordura corporal">
+
+		<input type="number" id="massa" placeholder="% Massa muscular">
+
+		<input type="number" id="metaPeso" placeholder="Meta de peso (kg)">
+
+		<button onclick="calcularIMC()">
+			Calcular IMC
+		</button>
+
+		<div class="resultado">
+
+			<p>
+				<strong>IMC:</strong>
+				<span id="resultadoIMC">-</span>
+			</p>
+
+			<p>
+				<strong>Peso Ideal:</strong>
+				<span id="pesoIdeal">-</span>
+			</p>
+
+		</div>
+
+	</section>
+
+	<section class="card">
+
+		<h2>📈 Evolução</h2>
+
+		<button onclick="registrarPeso()">
+			➕ Registrar Peso Atual
+		</button>
+
+		<div id="progressoMeta">
+			Nenhum progresso registrado.
+		</div>
+
+		<div class="barra-container">
+			<div id="barraProgresso"></div>
+		</div>
+
+		<h3>Histórico</h3>
+
+		<ul id="historicoPeso"></ul>
+
+	</section>
+
+	<section class="card">
+
+		<h2>🏋️ Treinos</h2>
+
+		<div class="botoes-treino">
+
+			<button onclick="mostrarTreino('A')">Treino A</button>
+
+			<button onclick="mostrarTreino('B')">Treino B</button>
+
+			<button onclick="mostrarTreino('C')">Treino C</button>
+
+			<button onclick="mostrarTreino('D')">Treino D</button>
+
+			<button onclick="mostrarTreino('E')">Treino E</button>
+
+		</div>
+
+		<h3 id="tituloTreino">
+			Selecione um treino
+		</h3>
+
+		<div id="listaTreino"></div>
+
+	</section>
+
+	<section class="card">
+
+		<h2>📝 Anotações</h2>
+
+		<textarea
+			id="anotacoes"
+			rows="6"
+			placeholder="Digite suas observações..."
+		></textarea>
+
+	</section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
